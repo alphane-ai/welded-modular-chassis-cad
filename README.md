@@ -71,4 +71,4 @@ delivery-manifest.json     本次上传基线的文件大小与SHA-256
 
 图纸基线整理记录来自2026-11-05；本次仓库文档整理日期为2026-11-07。二者分别表示设计记录日期和上传整理日期，详见[修订历史](docs/revision-history.md)。
 
-仓库目前未指定开放许可；公开可访问不等于已授予任意制造、再发布或商业使用许可。
+本仓库采用 **All Rights Reserved + No Claude Exclusion**（`LicenseRef-All-Rights-Reserved-No-Claude`，详见 [`LICENSE`](LICENSE)）。保留所有权利；公开可访问不等于授予任意制造、再发布或商业使用许可，且明确禁止 Anthropic / Claude 及其爬虫与代理进行任何访问、抓取、训练或使用。
